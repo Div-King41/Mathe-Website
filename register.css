@@ -1,0 +1,231 @@
+*,
+*::before
+*::after{
+    box-sizing: border-box;
+}
+
+body{
+    margin: auto;
+    opacity: 0;
+    transition: opacity 0.8s ease-in;
+}
+
+body.loaded{
+    opacity: 1;
+}
+
+body{
+    font-family: 'Saira', sans-serif;
+    background-color: #ccc;
+    margin: 0;
+    padding: 0;
+}
+
+.register{
+    max-width: 400px;
+    margin: 70px auto;
+    background-color: #ffff;
+    padding: 20px;
+    text-align: center;
+}
+
+h1{
+    font-size: 50px;
+}
+
+.form{
+    display: block;
+    padding: 10px;
+    text-align: left;
+}
+.form label{
+    font-size: 17px;
+}
+.form input{
+    padding: 15px;
+    width: 85%;
+    margin-top: 10px;
+    font-size: 15px;
+}
+.form button{
+    padding: 15px;
+    background-color:  rgb(118, 118, 250);
+    margin: 10px auto;
+    width: 95%;
+    color: white;
+    border: 1px solid #ccc;
+    font-size: 17px;
+}
+
+.forgot{
+    display: flex;
+    gap: 3rem;
+    text-align: center;
+    padding-left: 1.5rem;
+    font-size: 14px;
+    text-decoration: underline;
+}
+.forgot p:hover{
+    color:  rgb(63, 4, 172);
+    cursor: pointer;
+}
+
+.sign-with{
+    text-align: center;
+    font-weight: 400;
+    font-size: 15px;
+}
+
+.icons{
+    display: flex;
+    gap: 2rem;
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+}
+.icons a{
+    text-decoration: none;
+    color: #000;
+}
+.icons p{
+    font-size: 14px;
+}
+
+.twitter{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #f8ecec;
+    padding: 5px;
+    border-radius: 18px;
+}
+.google{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #f8ecec;
+    padding: 5px;
+    border-radius: 18px;
+}
+
+
+footer{
+    background-color: #000;
+    padding: 30px;
+    color: white;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.me img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 75px;
+    border: 1px solid #fff;
+}
+.me{
+    text-align: center;
+    font-family: 'Saira', sans-serif;
+    color: #fff;
+    padding-top: 30px;
+}
+
+.contact-me{
+    padding: 10px;
+    font-family: 'Saira', sans-serif;
+    text-align: center;
+    margin-left: 5rem;
+}
+.contact-me a{
+    text-decoration: none;
+    color: white;
+}
+.contact-me a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+}
+
+.facebook{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.tell{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.email{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.nav-links{
+    padding-top: 25px;
+}
+
+.nav-links ul{
+    list-style-type: none;
+}
+.nav-links a{
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 2px;
+    font-family: 'Saira', sans-serif;
+    color: white;
+}
+.nav-links li{
+    padding: 20px;
+}
+
+.nav-links button{
+    padding: 10px;
+    font-family: 'Saira', sans-serif;
+    text-align: center;
+    border: 1px solid #fff;
+    font-size: 16px;
+    width: 8rem;
+    margin-left: 60px;
+}
+.nav-links button a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+}
+.nav-links button:hover{
+    cursor: pointer;
+    text-decoration: none;
+    background-color: #ccc;
+    transition: all 0.4s ease;
+}
+
+.ask{
+    font-family: 'Saira', sans-serif;
+    padding: 40px 50px 10px 10px;
+}
+.ask-write{
+    align-items: center;
+    gap: 10px;
+    display: flex;
+    padding-top: 20px;
+}
+.ask-write textarea{
+    padding: 15px;
+    width: 100%;
+    font-size: 16px;
+    align-items: center;
+}
+.ask-write button{
+    padding: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 40%;
+}
+.ask-write button:hover{
+    cursor: pointer;
+    background-color: #ccc;
+    transition: all 0.4s ease;
+}

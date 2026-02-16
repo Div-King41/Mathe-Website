@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tests</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Bungee&family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="test.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <header class="header">
+        <div class="main">
+
+            <div class="logo">
+                <p><span class="first">Learn</span> <br><span class="second">Mathematics</span></p>
+            </div>
+        <div class="nav">
+            <ul>
+                <li><a href="home.html">Start</a></li>
+                <li><a href="https://www.crazygames.com/t/math">Spiele</a></li>
+                <li><a href="tests.html">Test</a></li>
+                <li><a href="register.html">Anmeldung</a></li>
+            </ul>
+
+            <div class="btn">
+                <button><a href="contacts.html">Kontakt</a></button>
+            </div>
+            
+        </div>
+
+        </div>
+
+        <div class="learn-more">
+            <p>Mathetest Starten</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="content">
+            <p>
+                „Lass uns einfache Mathe üben und Spaß dabei haben.“
+            </p>
+        </section>
+
+        <section class="test-shit">
+            <div id="app">
+                <h1>Aufgabe auswählen (Textaufgaben)</h1>
+            <div style="text-align:center; margin-bottom:20px;">
+                <button class="section-btn" onclick="startSection('addition')">Addition</button>
+                <button class="section-btn" onclick="startSection('subtraction')">Subtraktion</button>
+                <button class="section-btn" onclick="startSection('multiplication')">Multiplikation</button>
+                <button class="section-btn" onclick="startSection('division')">Division</button>
+            </div>
+
+        <h2 id="section-title"></h2>
+            <div id="question-container" class="question-box" style="display:none;">
+                <p id="question"></p>
+            <div class="options" id="options"></div>
+        </div>
+                <button id="confirmBtn" onclick="checkAnswer()" style="display:none;">Bestätigen</button>
+                    <div id="explanation"></div>
+                    <div id="progress"></div>
+            <div id="score-box"></div>
+        </div>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <div class="dev">
+            <div class="me">
+                <h2>Entwickler</h2>
+                <img src="images/footer.jpg" alt="A boy smiling">
+            </div>
+
+            <div class="contact-me">
+                <div class="facebook">
+                    <i class="fa-brands fa-facebook"></i>
+                    <div>
+                        <p><a href="https://www.facebook.com/profile-php?id=61583612011343" target="_blank">Dev Nico</a></p>
+                    </div>
+                </div>
+                <div class="tell">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <p><a href="https://wa.me/4915211383113" target="_blank">+4915211383113</a></p>
+                    </div>
+                </div>
+                <div class="email">
+                    <i class="fa-regular fa-message"></i>
+                    <div>
+                        <p><a href="mailto:bebeali648@gmail.com" target="_blank">bebeali648@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <ul>
+                <li><a href="home.html">Start</a></li>
+                <li><a href="https://www.crazygames.com/t/math">Spiele</a></li>
+                <li><a href="tests.html">Test</a></li>
+                <li><a href="register.html">Anmeldung</a></li>
+            </ul>
+
+            <div class="contact-btn">
+                <button><a href="contacts.html">Kontakt</a></button>
+            </div>
+        </div>
+        <div class="ask">
+            <div class="ask-text">
+                <h3>Noch Fragen?</h3>
+                <p>Hast du Fragen? Frag uns gern, wenn etwas unklar ist.</p>
+            </div>
+
+            <div class="ask-write">
+                <textarea name="ask" id="t1" placeholder="Fragen..."></textarea>
+                <button type="submit" id="t1">Senden</button>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>

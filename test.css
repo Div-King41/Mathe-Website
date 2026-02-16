@@ -1,0 +1,365 @@
+*,
+*::before
+*::after{
+    box-sizing: border-box;
+}
+
+body{
+    margin: auto;
+    opacity: 0;
+    transition: opacity 0.8s ease-in;
+}
+
+body.loaded{
+    opacity: 1;
+}
+
+.header{
+    background-image: url(images/test.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 60vh;
+    position: relative;
+}
+
+.header::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.header *{
+    position: relative;
+    z-index: 2;
+}
+
+.main{
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    align-items: center;
+}
+
+.logo{
+    padding-left: 30px;
+    text-align: center;
+}
+
+.first{
+    font-family: 'Bebas Neue', sans-serif;
+    color: white;
+    font-weight: 500;
+    font-size: 25px;
+}
+.second{
+    font-family: 'Bungee', sans-serif;
+    color: yellow;
+    font-weight: 600;
+    font-size: 30px;
+}
+.nav 
+{
+    display: flex;
+    align-items: center;
+    padding-right: 30px;
+}
+
+.nav ul{
+    list-style-type: none;
+}
+
+.nav li{
+    display: inline;
+    padding: 20px;
+}
+
+.nav li a{
+    text-decoration: none;
+    font-family: 'Saira', sans-serif;
+    color: white;
+}
+
+.nav a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.btn button{
+    padding: 10px;
+    font-family: 'Saira', sans-serif;
+    text-align: center;
+    border: 1px solid #fff;
+    font-size: 16px;
+    width: 8rem;
+}
+
+
+.btn button a{
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.btn button:hover{
+    cursor: pointer;
+    text-decoration: none;
+    background-color: #ccc;
+    transition: all 0.4s ease;
+}
+
+.btn button a:hover{
+    text-decoration: none;
+}
+
+.learn-more{
+    display: block;
+    text-align: center;
+    padding: 10px;
+    font-family: 'Saira', sans-serif;
+    padding-top: 20px;
+    background-attachment: scroll;
+}
+
+.learn-more p{
+    color: white;
+    font-size: 60px;
+}
+
+
+.content{
+    padding: 20px;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    border-bottom: 1px solid #ccc;
+    margin-right: 130px;
+    margin-left: 130px;
+}
+
+.content p{
+    text-align: center;
+    font-family: 'saira', sans-serif;
+    font-size: 25px;
+}
+
+.test-shit{
+    padding-top: 10%;
+    padding: 150px 20px 20px 20px;
+    text-align: center;
+    font-family: 'Saira', sans-serif;
+}
+
+#app{
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 700px;
+    width: 100%;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin: auto;
+}
+
+.question-box{
+    margin-bottom: 20px; 
+    padding: 15px; 
+    background: #f9f9f9; 
+    border-radius: 8px; 
+    border: 1px solid #ddd;
+}
+
+.options button{
+    display: block; 
+    width: 100%; 
+    margin: 8px 0; 
+    padding: 10px; 
+    border: none; 
+    border-radius: 5px; 
+    background: #e0e7ff; cursor: pointer; 
+    font-size: 16px; 
+    transition: 0.2s;
+}
+
+.options button:hover{
+    background: #c7d2fe;
+}
+
+.options button.selected{
+    background: #6366f1; color: #fff;
+}
+
+#confirmBtn{
+    width: 100%; 
+    padding: 12px; 
+    background: #10b981; 
+    color: white; 
+    font-size: 16px; 
+    border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    margin-top: 10px; 
+}
+
+#confirmBtn:hover{
+    background-color: #059669;
+}
+
+#explanation{
+    margin-top: 15px; 
+    padding: 12px; 
+    background: #fef3c7; 
+    border-left: 5px solid #facc15; 
+    border-radius: 5px; 
+    display: none; 
+    font-size: 14px;
+}
+
+#progress, #score-box{
+    margin-top: 15px; 
+    font-weight: bold; 
+    color: #374151;
+}
+
+.section-btn{
+    margin: 10px 5px; 
+    padding: 8px 12px; 
+    cursor: pointer; 
+    border-radius: 5px; 
+    border: none; 
+    background: #3b82f6; 
+    color: #fff; 
+    transition: 0.2s; 
+    font-family: 'Saira', sans-serif;
+}
+
+.section-btn:hover{
+    background-color: #2563eb;
+}
+
+
+footer{
+    background-color: #000;
+    padding: 30px;
+    color: white;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.me img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 75px;
+    border: 1px solid #fff;
+}
+.me{
+    text-align: center;
+    font-family: 'Saira', sans-serif;
+    color: #fff;
+    padding-top: 30px;
+}
+
+.contact-me{
+    padding: 10px;
+    font-family: 'Saira', sans-serif;
+    text-align: center;
+    margin-left: 5rem;
+}
+.contact-me a{
+    text-decoration: none;
+    color: white;
+}
+.contact-me a:hover{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+}
+
+.facebook{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.tell{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.email{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.nav-links{
+    padding-top: 25px;
+}
+
+.nav-links ul{
+    list-style-type: none;
+}
+.nav-links a{
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 2px;
+    font-family: 'Saira', sans-serif;
+    color: white;
+}
+.nav-links li{
+    padding: 20px;
+}
+
+.nav-links button{
+    padding: 10px;
+    font-family: 'Saira', sans-serif;
+    text-align: center;
+    border: 1px solid #fff;
+    font-size: 16px;
+    width: 8rem;
+    margin-left: 60px;
+}
+.nav-links button a{
+    text-decoration: none;
+    color: #000;
+    font-weight: 700;
+}
+.nav-links button:hover{
+    cursor: pointer;
+    text-decoration: none;
+    background-color: #ccc;
+    transition: all 0.4s ease;
+}
+
+.ask{
+    font-family: 'Saira', sans-serif;
+    padding: 40px 50px 10px 10px;
+}
+.ask-write{
+    align-items: center;
+    gap: 10px;
+    display: flex;
+    padding-top: 20px;
+}
+.ask-write textarea{
+    padding: 15px;
+    width: 100%;
+    font-size: 16px;
+    align-items: center;
+}
+.ask-write button{
+    padding: 20px;
+    font-size: 16px;
+    font-weight: 600;
+    width: 40%;
+}
+.ask-write button:hover{
+    cursor: pointer;
+    background-color: #ccc;
+    transition: all 0.4s ease;
+}
